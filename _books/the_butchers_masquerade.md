@@ -9,7 +9,7 @@ categories: fantasy sci-fi audiobook
 tags: 
 buy_link: 
 started: 2026-08-01
-finished: 
+finished: 2026-08-24
 released: 2022
 stars: 
 goodreads_review: 
