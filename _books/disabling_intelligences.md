@@ -9,9 +9,9 @@ categories: tech ai
 tags: 
 buy_link: 
 started: 2026-1-6
-finished: 
+finished: 2026-11-28
 released: 2025
 stars: 
 goodreads_review: 
-status: Reading
+status: Finished
 ---

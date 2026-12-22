@@ -13,5 +13,5 @@ finished:
 released: 2022
 stars: 
 goodreads_review: 
-status: Reading
+status: Finished
 ---

@@ -29,7 +29,7 @@ My interests broadly lie in the realm of human-centered computing, specifically 
 ##### Serious Games
 - Gamifying treatment of cognitive-communication disorders and oculomotor dysfunction post-brain injury
 
-##### Adaptive Design
-- Dynamic adjustment of therapeutic serious games using ML and eye tracking based on cognitive load and treatment progression
+##### Participatory Design
+- Including end users in the prototyping process for therapeutic games
 
 Outside of academia, you'll find me playing video games or tabletop games, meandering through nature taking photos of the local flora and fauna, hanging out with my cat, or volunteering in wildlife rehab.
