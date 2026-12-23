@@ -70,7 +70,12 @@ ninja.data = [{
             window.location.href = "/blog/2015/formatting-and-links/";
           
         },
-      },{id: "books-disabling-intelligences-legacies-of-eugenics-and-how-we-are-wrong-about-ai",
+      },{id: "books-a-parade-of-horribles",
+          title: 'A Parade of Horribles',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/a_parade_of_horribles/";
+            },},{id: "books-disabling-intelligences-legacies-of-eugenics-and-how-we-are-wrong-about-ai",
           title: 'Disabling Intelligences - Legacies of Eugenics and How We are Wrong about AI...',
           description: "",
           section: "Books",handler: () => {
@@ -80,6 +85,26 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_butchers_masquerade/";
+            },},{id: "books-the-dungeon-anarchist-39-s-cookbook",
+          title: 'The Dungeon Anarchist&amp;#39;s Cookbook',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/the_dungeon_anarchists_cookbook/";
+            },},{id: "books-the-eye-of-the-bedlam-bride",
+          title: 'The Eye of the Bedlam Bride',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/the_eye_of_the_bedlam_bride/";
+            },},{id: "books-the-gate-of-the-feral-gods",
+          title: 'The Gate of the Feral Gods',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/the_gate_of_the_feral_gods/";
+            },},{id: "books-this-inevitable-ruin",
+          title: 'This Inevitable Ruin',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/this_inevitable_ruin/";
             },},{id: "news-graduated-from-cu-boulder-with-my-ms-in-computational-linguistics-mortar-board",
           title: 'Graduated from CU Boulder with my MS in Computational Linguistics! :mortar_board:',
           description: "",
